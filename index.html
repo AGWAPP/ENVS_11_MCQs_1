@@ -48,7 +48,7 @@
             </div>
             <div>
                 <h1 class="text-xl font-bold tracking-tight leading-tight">Hatgacha Haridas Vidyapith (H.S.)</h1>
-                <p class="text-xs text-green-100">পরিবেশ বিদ্যা (EVS) - একাদশ শ্রেণী প্রথম সেমিস্টার</p>
+                <p class="text-xs text-green-100">পরিবেশ বিদ্যা (EVS) - একাদশ শ্রেণী</p>
             </div>
         </div>
         <div id="user-menu" class="hidden flex items-center gap-4">
@@ -103,7 +103,7 @@
                             <div>
                                 <label class="block text-sm font-semibold text-slate-700 mb-1">শ্রেণী (Class)</label>
                                 <!-- Auto-filled Class -->
-                                <input type="text" id="reg-class" value="XII" class="w-full border border-slate-300 rounded-lg px-4 py-2 bg-slate-100 text-slate-600 font-bold outline-none cursor-not-allowed" readonly>
+                                <input type="text" id="reg-class" value="XI" class="w-full border border-slate-300 rounded-lg px-4 py-2 bg-slate-100 text-slate-600 font-bold outline-none cursor-not-allowed" readonly>
                             </div>
                         </div>
                         <div>
@@ -355,8 +355,8 @@
         // Storage Key changed to v3 to ensure old passwords are reset automatically for local testing
         if(!localStorage.getItem('hhv_users_v3')) {
             localStorage.setItem('hhv_users_v3', JSON.stringify([
-                { roll: "101", password: "pass", name: "Student Tester", role: "student", class: "XII", school: "Hatgacha Haridas Vidyapith (H.S.)" },
-                { roll: "admin", password: "admin", name: "System Admin", role: "admin", class: "", school: "Hatgacha Haridas Vidyapith (H.S.)" }
+                { roll: "101", password: "pass123", name: "অয়ন দাস", role: "student", class: "XI", school: "Hatgacha Haridas Vidyapith (H.S.)" },
+                { roll: "admin", password: "1234", name: "Head Teacher", role: "admin", class: "", school: "Hatgacha Haridas Vidyapith (H.S.)" }
             ]));
             localStorage.setItem('hhv_results_v3', JSON.stringify([]));
         }
